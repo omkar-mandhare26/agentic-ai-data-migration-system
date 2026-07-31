@@ -1,0 +1,6 @@
+streamlit
+pymongo
+dotenv
+sqlalchemy 
+python-dotenv
+openai

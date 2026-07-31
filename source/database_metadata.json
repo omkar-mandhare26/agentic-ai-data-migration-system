@@ -1,0 +1,123 @@
+{
+    "database": "sample_mflix",
+    "collections": {
+        "theaters": {
+            "document_count": 1564,
+            "fields": {
+                "_id": "ObjectId",
+                "theaterId": "int",
+                "location": "object",
+                "location.address": "object",
+                "location.address.street1": "str",
+                "location.address.city": "str",
+                "location.address.state": "str",
+                "location.address.zipcode": "str",
+                "location.geo": "object",
+                "location.geo.type": "str",
+                "location.geo.coordinates": "array<float>"
+            }
+        },
+        "embedded_movies": {
+            "document_count": 3483,
+            "fields": {
+                "_id": "ObjectId",
+                "plot": "str",
+                "genres": "array<str>",
+                "runtime": "int",
+                "rated": "str",
+                "cast": "array<str>",
+                "poster": "str",
+                "title": "str",
+                "fullplot": "str",
+                "languages": "array<str>",
+                "released": "datetime",
+                "directors": "array<str>",
+                "writers": "array<str>",
+                "awards": "object",
+                "awards.wins": "int",
+                "awards.nominations": "int",
+                "awards.text": "str",
+                "lastupdated": "str",
+                "year": "int",
+                "imdb": "object",
+                "imdb.rating": "float",
+                "imdb.votes": "int",
+                "imdb.id": "int",
+                "countries": "array<str>",
+                "type": "str",
+                "tomatoes": "object",
+                "tomatoes.viewer": "object",
+                "tomatoes.viewer.rating": "float",
+                "tomatoes.viewer.numReviews": "int",
+                "tomatoes.viewer.meter": "int",
+                "tomatoes.production": "str",
+                "tomatoes.lastUpdated": "datetime",
+                "num_mflix_comments": "int",
+                "plot_embedding": "Binary",
+                "plot_embedding_voyage_3_large": "Binary"
+            }
+        },
+        "movies": {
+            "document_count": 21349,
+            "fields": {
+                "_id": "ObjectId",
+                "plot": "str",
+                "genres": "array<str>",
+                "runtime": "int",
+                "cast": "array<str>",
+                "num_mflix_comments": "int",
+                "poster": "str",
+                "title": "str",
+                "fullplot": "str",
+                "countries": "array<str>",
+                "released": "datetime",
+                "directors": "array<str>",
+                "writers": "array<str>",
+                "awards": "object",
+                "awards.wins": "int",
+                "awards.nominations": "int",
+                "awards.text": "str",
+                "lastupdated": "str",
+                "year": "int",
+                "imdb": "object",
+                "imdb.rating": "float",
+                "imdb.votes": "int",
+                "imdb.id": "int",
+                "type": "str",
+                "tomatoes": "object",
+                "tomatoes.viewer": "object",
+                "tomatoes.viewer.rating": "float",
+                "tomatoes.viewer.numReviews": "int",
+                "tomatoes.lastUpdated": "datetime"
+            }
+        },
+        "comments": {
+            "document_count": 41079,
+            "fields": {
+                "_id": "ObjectId",
+                "name": "str",
+                "email": "str",
+                "movie_id": "ObjectId",
+                "text": "str",
+                "date": "datetime"
+            }
+        },
+        "sessions": {
+            "document_count": 1,
+            "fields": {
+                "_id": "ObjectId",
+                "user_id": "str",
+                "jwt": "str"
+            }
+        },
+        "users": {
+            "document_count": 185,
+            "fields": {
+                "_id": "ObjectId",
+                "name": "str",
+                "email": "str",
+                "password": "str"
+            }
+        }
+    }
+}
